@@ -54,3 +54,8 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Edtech Course Provider Routing:** Grab a key at the [Infrai console](https://infrai.cc) — one key and one bill across AI, email, storage and the rest, all plain REST. Billing & account docs: https://docs.infrai.cc.
+
+## Questions people ask
+
+**Is there an SDK I should install first?**  
+No. `run.py` reaches `account.routing.set` over plain HTTP, which is why the whole setup is `python3` plus one environment variable. For a edtech provider migration example that is the entire dependency story.
